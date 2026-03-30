@@ -1,0 +1,23 @@
+
+POST http://localhost:8080/api/authen_request HTTP/1.1
+Content-Type: application/json
+
+{
+    "authen_request": "bebe"
+}
+
+
+GET http://localhost:8080/api/menu/all HTTP/1.1
+Content-Type: application/json
+
+
+POST http://127.0.0.1:8080/api/authen_request HTTP/1.1
+Content-Type: application/json
+
+{
+    "authen_request": "fasai"
+}
+
+
+GET http://localhost:8080/api/menu/detail/1 HTTP/1.1
+Content-Type: application/json
