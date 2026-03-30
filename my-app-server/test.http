@@ -1,0 +1,15 @@
+POST http://localhost:8080/api/orders/create
+Content-Type: application/json
+
+{
+  "menu_id": 1,
+  "no_of_sell": 2,
+  "buyer_id": 1
+}
+###
+POST http://localhost:8080/api/orders/confirm
+Content-Type: application/json
+
+{
+  "sell_id": 3
+}
