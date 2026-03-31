@@ -83,6 +83,20 @@ module.exports = {
         } catch (err) {
             return {isError: true, result: false, errorMessage: err.message};
         }
+    },
+
+    countMenuBySell: async () => {
+    var query = "SELECT m.menu_name, SUM(s.no_of_sell) AS total_sales"+
+        "FROM sell s " +
+        "JOIN menus m ON s.menu_id = m.menu_id"+
+        "GROUP BY m.menu_name";
+
+    try {
+        const [results] = await pool.query(query);
+        return { isError: false, result: true, data: results };
+    } catch (err) {
+        return { isError: true, result: false, errorMessage: err.message };
+    }
     }
 
 };
